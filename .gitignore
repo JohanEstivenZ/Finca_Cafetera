@@ -1,0 +1,44 @@
+# ==========================================
+# Spring Boot / Gradle / Java
+# ==========================================
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# Archivos compilados y logs
+*.class
+*.log
+
+# ==========================================
+# Entornos de desarrollo (IDE)
+# ==========================================
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Eclipse / VS Code (por compatibilidad)
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+.vscode/
+
+# ==========================================
+# Scripts y archivos de pruebas
+# ==========================================
+# Ignorar todos los scripts de PowerShell
+*.ps1
+
+# ==========================================
+# Archivos del Sistema Operativo
+# ==========================================
+.DS_Store
+Thumbs.db
